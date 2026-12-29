@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "rithmomai"
+version = "0.1.1"
+description = "A human-like neural network player for Rithmomachia"
+requires-python = ">=3.11"
+dependencies = []
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+[tool.setuptools.packages.find]
+include = ["engine*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+[tool.ruff]
+line-length = 100
+target-version = "py311"
